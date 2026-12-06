@@ -1,0 +1,6 @@
+from config import FEATUERS
+
+if FEATUERS["dark_mode"]:
+    print("show dark theme")
+else:
+    print("show light theme")
